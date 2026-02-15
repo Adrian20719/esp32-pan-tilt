@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ESP32 Pan-Tilt Project | Group T</title>
+
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      background-color: #f2f4f7;
+      color: #333;
+      line-height: 1.6;
+    }
+
+    header {
+      background-color: #1976d2;
+      color: white;
+      padding: 25px;
+      text-align: center;
+    }
+
+    section {
+      background: white;
+      margin: 20px;
+      padding: 20px;
+      border-radius: 8px;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    }
+
+    h2 {
+      color: #1976d2;
+    }
+
+    ul, ol {
+      margin-left: 20px;
+    }
+
+    footer {
+      background-color: #222;
+      color: white;
+      text-align: center;
+      padding: 15px;
+      margin-top: 30px;
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>ESP32 Pan-Tilt Servo Project</h1>
+  <p>Joystick Controlled System</p>
+</header>
+
+<section>
+  <h2>📘 Project Overview</h2>
+  <p>
+    This project uses an ESP32 microcontroller and a joystick module
+    to control two servo motors in a pan-tilt mechanism. It is commonly
+    used in camera control, robotics, and automation systems.
+  </p>
+</section>
+
+<section>
+  <h2>🌟 Benefits of This Project</h2>
+  <ul>
+    <li>Easy to build and understand for beginners</li>
+    <li>Low cost and uses easily available components</li>
+    <li>Improves knowledge of ESP32 and servo control</li>
+    <li>Useful for robotics, surveillance, and IoT projects</li>
+    <li>Can be expanded with Wi-Fi or camera modules</li>
+  </ul>
+</section>
+
+<section>
+  <h2>🛠️ Methods to Use the System</h2>
+  <ol>
+    <li>Connect the joystick and servos to the ESP32 correctly</li>
+    <li>Upload the control code using Arduino IDE</li>
+    <li>Power the ESP32 using USB or external power supply</li>
+    <li>Move the joystick horizontally to rotate the pan servo</li>
+    <li>Move the joystick vertically to rotate the tilt servo</li>
+  </ol>
+</section>
+
+<section>
+  <h2>🔧 Applications</h2>
+  <ul>
+    <li>Camera pan-tilt control</li>
+    <li>Robotic arm movement</li>
+    <li>Smart surveillance systems</li>
+    <li>Educational and science projects</li>
+  </ul>
+</section>
+
+<section>
+  <h2>🛡️ Warranty Information</h2>
+  <p>
+    This project is developed for educational purposes only.
+    The creators are not responsible for any hardware damage
+    caused by incorrect wiring, overvoltage, or improper handling.
+  </p>
+  <p>
+    Individual components such as ESP32, servo motors, and joystick
+    are covered under the manufacturer’s warranty only.
+  </p>
+</section>
+
+<footer>
+  <p>Created by <strong>Group T</strong></p>
+</footer>
+
+</body>
+</html>
